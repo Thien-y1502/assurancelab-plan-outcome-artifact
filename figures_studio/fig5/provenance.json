@@ -1,0 +1,28 @@
+{
+  "stem": "fig5",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:39:23.552486+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig5.pdf",
+      "sha256": "4568c5a529e4dbfac18716cdd60e99e16396cbc4826737cb154ed8b22d3ae47c"
+    },
+    "svg": {
+      "file": "fig5.svg",
+      "sha256": "2b827b1dd661f8b8aed3404bfc3043762e5fa121aee5faab3bb0f695c8db9178"
+    },
+    "png": {
+      "file": "fig5.png",
+      "sha256": "e43c4314d8b0efabe538a8257841951c5a554e38e1f3590363b139f453ebd508"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "83cb3d16f5b9274132c9d99ea9015b3c71d86ae388620d25e6760be09c97d88e"
+    }
+  ],
+  "notes": "P5 threshold gaps and single-seed synthetic archetype accuracies"
+}

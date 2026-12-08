@@ -1,0 +1,7 @@
+fault,field,before,after,changed
+Payment outage,Payment available,False,True,1
+Database restore,Payment integrity,0,1,1
+Queue backlog,Capacity fraction,0.40,0.95,1
+Privileged drift,Privilege reviewed,False,True,1
+Backup stale,RPO age (min),24,2,1
+Escalation delay,RTO field (min),95,25,1

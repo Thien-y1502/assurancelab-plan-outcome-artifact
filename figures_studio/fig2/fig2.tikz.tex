@@ -1,0 +1,58 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+\definecolor{oiBlue}{HTML}{0072B2}
+\definecolor{oiGreen}{HTML}{009E73}
+\definecolor{oiAmber}{HTML}{E69F00}
+\definecolor{oiVerm}{HTML}{D55E00}
+\definecolor{oiSlate}{HTML}{334155}
+\definecolor{fillBlue}{HTML}{EEF5FB}
+\definecolor{fillGreen}{HTML}{ECFDF5}
+\definecolor{fillAmber}{HTML}{FFFBEB}
+\definecolor{fillVerm}{HTML}{FFF5F0}
+\definecolor{fillGray}{HTML}{F8FAFC}
+
+\begin{document}
+\rmfamily
+\begin{tikzpicture}[
+    every node/.style={font=\rmfamily\normalsize},
+    gate/.style={draw=oiBlue, line width=0.95pt, rounded corners=3pt, fill=fillBlue, align=center, inner sep=5pt, minimum height=11mm, text width=38mm},
+    outP/.style={draw=oiGreen, line width=1.1pt, rounded corners=3pt, fill=fillGreen, align=center, inner sep=5pt, minimum height=11mm, text width=33mm},
+    outF/.style={draw=oiVerm, line width=1.0pt, rounded corners=3pt, fill=fillVerm, align=center, inner sep=5pt, minimum height=11mm, text width=33mm},
+    outU/.style={draw=oiAmber!85!black, line width=0.95pt, rounded corners=3pt, fill=fillAmber, align=center, inner sep=5pt, minimum height=11mm, text width=37mm},
+    arrow/.style={-{Stealth[length=2.4mm,width=1.6mm]}, line width=0.9pt, draw=oiSlate},
+    lbl/.style={font=\rmfamily\small\bfseries, text=oiSlate, fill=white, inner sep=1.5pt}
+]
+
+% Gate 1
+\node[gate] (g1) {\textbf{Gate 1:} Action ID recorded?};
+\node[outU, right=16mm of g1] (u1) {$\mathsf{U}$: Indeterminate\\(no positive assurance)};
+
+% Gate 2 below Gate 1
+\node[gate, below=11mm of g1] (g2) {\textbf{Gate 2:} Evidence\\admissible?};
+\node[outU, right=16mm of g2] (u2) {Non-positive state:\\$\mathsf{U}$, Expired, or Conflict};
+
+% Gate 3 below Gate 2
+\node[gate, below=11mm of g2] (g3) {\textbf{Gate 3:} Objectives\\satisfied?};
+\node[outF, below left=11mm and -16mm of g3] (f1) {$\mathsf{F}$: Definite negative\\(admissible violation)};
+\node[outP, below right=11mm and -16mm of g3] (p1) {$\mathsf{P}$: Verified positive\\(all guards hold)};
+
+% Strict horizontal/vertical orthogonal routing ONLY
+\draw[arrow] (g1.east) -- node[lbl, above=2pt]{no} (u1.west);
+\draw[arrow] (g1.south) -- node[lbl, left=3pt]{yes} (g2.north);
+
+\draw[arrow] (g2.east) -- node[lbl, above=2pt]{no} (u2.west);
+\draw[arrow] (g2.south) -- node[lbl, left=3pt]{yes} (g3.north);
+
+% Orthogonal --| elbows from Gate 3 south/west/east
+\coordinate (g3split) at ($(g3.south) + (0,-4.5mm)$);
+\draw[line width=0.9pt, draw=oiSlate] (g3.south) -- (g3split);
+\draw[arrow] (g3split) -| node[lbl, pos=0.25, above=1.5pt]{no} (f1.north);
+\draw[arrow] (g3split) -| node[lbl, pos=0.25, above=1.5pt]{yes} (p1.north);
+
+\end{tikzpicture}
+\end{document}

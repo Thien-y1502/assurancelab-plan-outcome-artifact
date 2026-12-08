@@ -1,0 +1,28 @@
+{
+  "stem": "fig6",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:39:24.988472+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig6.pdf",
+      "sha256": "baebd691c5e4f10f55d9a09af833cdc41d72f04fdce7c30c9f61d0306a397dc2"
+    },
+    "svg": {
+      "file": "fig6.svg",
+      "sha256": "9e3cb7044b562eac76028e72b75784a2b65d17872ef5ee7784c8f49e703e489b"
+    },
+    "png": {
+      "file": "fig6.png",
+      "sha256": "f1acdd10463c99fd4dc8ac636f98bf00605b9d06338acdfe9122797a58632780"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "e5c807794a8224da2017f46f1993f7d167582915379cc5704b63e025977842da"
+    }
+  ],
+  "notes": "P5 Docker-bounded archetype accuracy and 80-record decision reconciliation"
+}

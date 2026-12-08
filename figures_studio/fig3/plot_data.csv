@@ -1,0 +1,9 @@
+panel,category,verified_positive,indeterminate,rto_recorded,rto_target
+a,Document review,360,0,,
+a,Executed verifier,180,180,,
+b,Backup stale,,,25,60
+b,Database restore,,,25,60
+b,Escalation delay,,,25,60
+b,Payment outage,,,25,60
+b,Privileged drift,,,25,60
+b,Queue backlog,,,25,60

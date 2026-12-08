@@ -1,0 +1,28 @@
+{
+  "stem": "fig4",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:38:34.388649+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig4.pdf",
+      "sha256": "9384681a5a8ee66aeecbdcabc4aa59c2801f49cd6a078d96d4b17d3f4440b9e5"
+    },
+    "svg": {
+      "file": "fig4.svg",
+      "sha256": "1b7f40c3fe23f7d456513c10a1631e2432ea717f6d031d093c890e02a5755155"
+    },
+    "png": {
+      "file": "fig4.png",
+      "sha256": "5a33e6e3d6ecc13f273e410b54cf13dc0269d207f3930d1889433b13ee79bbe9"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "66e22f931189bc138728ff0e2d9fd3ca10a89e380c1a620e47d82a04aa2c9e71"
+    }
+  ],
+  "notes": "P4 executed-arm field-level before/after transitions across six fault categories"
+}

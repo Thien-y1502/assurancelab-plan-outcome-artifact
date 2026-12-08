@@ -1,0 +1,25 @@
+{
+  "title": "Evidence-Bound Plan-to-Outcome Verification and Archetype-Held-Out Evaluation for Cloud Service Recovery: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
+  "description": "Reproducibility figures, CSV datasets, and provenance metadata for Evidence-Bound Plan-to-Outcome Verification in Cloud Service Recovery.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "cloud-recovery",
+    "business-continuity",
+    "fail-closed-assurance",
+    "domain-holdout",
+    "semantic-contracts"
+  ],
+  "creators": [
+    {
+      "name": "Nguyen, Minh Tuan",
+      "affiliation": "Posts and Telecommunications Institute of Technology (PTIT)"
+    },
+    {
+      "name": "Bui, Phi Hung",
+      "affiliation": "Posts and Telecommunications Institute of Technology (PTIT)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds}
+
+\definecolor{oiBlue}{HTML}{0072B2}
+\definecolor{oiSky}{HTML}{56B4E9}
+\definecolor{oiGreen}{HTML}{009E73}
+\definecolor{oiAmber}{HTML}{E69F00}
+\definecolor{oiVerm}{HTML}{D55E00}
+\definecolor{oiSlate}{HTML}{334155}
+\definecolor{fillBlue}{HTML}{EEF5FB}
+\definecolor{fillSky}{HTML}{F0F9FF}
+\definecolor{fillGreen}{HTML}{ECFDF5}
+\definecolor{fillAmber}{HTML}{FFFBEB}
+\definecolor{fillVerm}{HTML}{FFF5F0}
+
+\begin{document}
+\rmfamily
+\begin{tikzpicture}[
+    node distance=6mm and 7mm,
+    every node/.style={font=\rmfamily\normalsize},
+    boxblue/.style={draw=oiBlue, line width=0.9pt, rounded corners=3pt, fill=fillBlue, align=center, inner sep=5pt, minimum height=14mm},
+    boxsky/.style={draw=oiSky!85!black, line width=0.9pt, rounded corners=3pt, fill=fillSky, align=center, inner sep=5pt, minimum height=14mm},
+    boxfocus/.style={draw=oiGreen, line width=1.1pt, rounded corners=3pt, fill=fillGreen, align=center, inner sep=5pt, minimum height=14mm},
+    boxamber/.style={draw=oiAmber!85!black, line width=0.9pt, rounded corners=3pt, fill=fillAmber, align=center, inner sep=5pt, minimum height=14mm},
+    boxout/.style={draw=oiVerm, line width=1.1pt, rounded corners=3pt, fill=fillVerm, align=center, inner sep=5pt, minimum height=14mm},
+    arrow/.style={-{Stealth[length=2.4mm,width=1.6mm]}, line width=0.9pt, draw=oiSlate},
+    darrow/.style={-{Stealth[length=2.4mm,width=1.6mm]}, line width=0.9pt, draw=oiVerm, dashed},
+    lbl/.style={font=\rmfamily\small, text=oiSlate, fill=white, inner sep=1.5pt}
+]
+
+% Track 1: Evidence-bound contract assessment
+\node[boxblue, text width=30mm] (plan) {\textbf{Typed Contract}\\Service, action,\\and targets};
+\node[boxsky, right=6mm of plan, text width=33mm] (action) {\textbf{Observed Trace}\\Action ID, capacity,\\RTO/RPO};
+\node[boxfocus, right=6mm of action, text width=30mm] (gate) {\textbf{Admissibility Gate}\\Subject bind\\\& guards};
+\node[boxfocus, right=6mm of gate, text width=31mm] (cmp) {\textbf{Contract Checks}\\Objective \&\\action conjunction};
+\node[boxout, right=6mm of cmp, text width=26mm] (out) {\textbf{Decision}\\$\mathsf{P}$, $\mathsf{F}$, $\mathsf{U}$,\\or invalid};
+
+\draw[arrow] (plan.east) -- (action.west);
+\draw[arrow] (action.east) -- (gate.west);
+\draw[arrow] (gate.east) -- (cmp.west);
+\draw[arrow] (cmp.east) -- (out.west);
+
+% Track 2: Archetype holdout comparison
+\node[boxamber, below=14mm of action, text width=42mm] (source) {\textbf{Source Archetypes}\\Fit pooled threshold\\$\theta_{-h}$ only};
+\node[boxamber, below=14mm of cmp, text width=40mm] (held) {\textbf{Held-Out Archetype}\\Declared target $c_h$ \& oracle};
+
+\draw[arrow] (source.east) -- node[lbl, above=2pt]{compare regime} (held.west);
+\draw[darrow] (held.north) -- node[lbl, right=3pt]{evaluate only} (cmp.south);
+
+\begin{scope}[on background layer]
+  \node[draw=oiBlue!35, dashed, rounded corners=4pt, fill=fillBlue!25, fit=(plan)(out), inner sep=6pt, label={[font=\rmfamily\small\bfseries, text=oiBlue]above left:Upper Track: Plan-to-Outcome Verification Path}] {};
+  \node[draw=oiAmber!50, dashed, rounded corners=4pt, fill=fillAmber!25, fit=(source)(held), inner sep=6pt, label={[font=\rmfamily\small\bfseries, text=oiAmber!80!black]below left:Lower Track: Source-Only Holdout Evaluation Split}] {};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}
