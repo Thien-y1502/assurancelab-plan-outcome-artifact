@@ -1,7 +1,5 @@
-fault,field,before,after,changed
-Payment outage,Payment available,False,True,1
-Database restore,Payment integrity,0,1,1
-Queue backlog,Capacity fraction,0.40,0.95,1
-Privileged drift,Privilege reviewed,False,True,1
-Backup stale,RPO age (min),24,2,1
-Escalation delay,RTO field (min),95,25,1
+archetype,c_h,theta_minus_h,gap,syn_static,syn_pooled,syn_contract
+E-commerce,0.8000,0.8747,-0.0747,0.30,0.70,1.00
+Healthcare,0.8500,0.8635,-0.0135,0.50,0.90,1.00
+Regulated,0.9500,0.8303,0.1197,0.45,0.45,1.00
+SaaS,0.9000,0.8437,0.0563,0.30,0.65,1.00

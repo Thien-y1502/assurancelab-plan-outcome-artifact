@@ -2,27 +2,27 @@
   "stem": "fig4",
   "preset": "ieee_journal",
   "style_version": "V2_LaTeX_Serif_Ortho",
-  "generated_utc": "2026-12-08T18:38:34.388649+00:00",
+  "generated_utc": "2026-12-09T05:48:39.230818+00:00",
   "dpi_png": 600,
   "outputs": {
     "pdf": {
       "file": "fig4.pdf",
-      "sha256": "9384681a5a8ee66aeecbdcabc4aa59c2801f49cd6a078d96d4b17d3f4440b9e5"
+      "sha256": "d488335150b41fbaa6a3a47532b4fc9800c3b653bbaf2bc97a444f3bf3469ada"
     },
     "svg": {
       "file": "fig4.svg",
-      "sha256": "1b7f40c3fe23f7d456513c10a1631e2432ea717f6d031d093c890e02a5755155"
+      "sha256": "2ae9b8e8b46f7259ce60539c588547639a5ec70e8b4f634ded8553a97c17aa99"
     },
     "png": {
       "file": "fig4.png",
-      "sha256": "5a33e6e3d6ecc13f273e410b54cf13dc0269d207f3930d1889433b13ee79bbe9"
+      "sha256": "d4a728c76d98c45bd90094d339e873b7ca30cac1fea9a5a68db78295903e8d4c"
     }
   },
   "source_csvs": [
     {
       "path": "plot_data.csv",
-      "sha256": "66e22f931189bc138728ff0e2d9fd3ca10a89e380c1a620e47d82a04aa2c9e71"
+      "sha256": "83cb3d16f5b9274132c9d99ea9015b3c71d86ae388620d25e6760be09c97d88e"
     }
   ],
-  "notes": "P4 executed-arm field-level before/after transitions across six fault categories"
+  "notes": "Target-threshold gaps and single-seed synthetic archetype accuracies"
 }

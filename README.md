@@ -2,7 +2,7 @@
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Reproducible IEEE manuscript artifact and Stage 5B verified figures for assurancelab-plan-outcome-artifact.
+Reproducible artifact for plan-to-outcome verification and archetype-held-out evaluation in cloud service recovery.
 
 ## Repository Structure
 

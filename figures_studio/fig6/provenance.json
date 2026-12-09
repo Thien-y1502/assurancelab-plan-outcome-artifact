@@ -2,27 +2,27 @@
   "stem": "fig6",
   "preset": "ieee_journal",
   "style_version": "V2_LaTeX_Serif_Ortho",
-  "generated_utc": "2026-12-08T18:39:24.988472+00:00",
+  "generated_utc": "2026-12-09T05:55:29.194884+00:00",
   "dpi_png": 600,
   "outputs": {
     "pdf": {
       "file": "fig6.pdf",
-      "sha256": "baebd691c5e4f10f55d9a09af833cdc41d72f04fdce7c30c9f61d0306a397dc2"
+      "sha256": "e7659c3651ecbeca604466b5e7f237ff0f3254b980da48236e6247f316fbf474"
     },
     "svg": {
       "file": "fig6.svg",
-      "sha256": "9e3cb7044b562eac76028e72b75784a2b65d17872ef5ee7784c8f49e703e489b"
+      "sha256": "2b4169fc31252b4f8b175a348d542807cf1f70be602ca852bb229c583da9d141"
     },
     "png": {
       "file": "fig6.png",
-      "sha256": "f1acdd10463c99fd4dc8ac636f98bf00605b9d06338acdfe9122797a58632780"
+      "sha256": "c30fb8db7013f294142f238c8bea736837fa4a7502cd873934e4f7579435d421"
     }
   },
   "source_csvs": [
     {
       "path": "plot_data.csv",
-      "sha256": "e5c807794a8224da2017f46f1993f7d167582915379cc5704b63e025977842da"
+      "sha256": "66e22f931189bc138728ff0e2d9fd3ca10a89e380c1a620e47d82a04aa2c9e71"
     }
   ],
-  "notes": "P5 Docker-bounded archetype accuracy and 80-record decision reconciliation"
+  "notes": "Executed-arm field-level before/after transitions across six fault categories"
 }

@@ -30,29 +30,29 @@
 
 % Gate 1
 \node[gate] (g1) {\textbf{Gate 1:} Action ID recorded?};
-\node[outU, right=16mm of g1] (u1) {$\mathsf{U}$: Indeterminate\\(no positive assurance)};
+\node[outU, right=16mm of g1] (u1) {\textbf{U}: Indeterminate\\(no positive assurance)};
 
 % Gate 2 below Gate 1
 \node[gate, below=11mm of g1] (g2) {\textbf{Gate 2:} Evidence\\admissible?};
-\node[outU, right=16mm of g2] (u2) {Non-positive state:\\$\mathsf{U}$, Expired, or Conflict};
+\node[outU, right=16mm of g2] (u2) {Non-positive state:\\\textbf{U}, Expired, or Conflict};
 
 % Gate 3 below Gate 2
 \node[gate, below=11mm of g2] (g3) {\textbf{Gate 3:} Objectives\\satisfied?};
-\node[outF, below left=11mm and -16mm of g3] (f1) {$\mathsf{F}$: Definite negative\\(admissible violation)};
-\node[outP, below right=11mm and -16mm of g3] (p1) {$\mathsf{P}$: Verified positive\\(all guards hold)};
+\node[outF, below=16mm of g3, xshift=-10mm] (f1) {\textbf{F}: Definite negative\\(admissible violation)};
+\node[outP, right=10mm of f1] (p1) {\textbf{P}: Verified positive\\(all guards hold)};
 
 % Strict horizontal/vertical orthogonal routing ONLY
 \draw[arrow] (g1.east) -- node[lbl, above=2pt]{no} (u1.west);
-\draw[arrow] (g1.south) -- node[lbl, left=3pt]{yes} (g2.north);
+\draw[arrow] (g1.south) -- node[lbl, left=4pt]{yes} (g2.north);
 
 \draw[arrow] (g2.east) -- node[lbl, above=2pt]{no} (u2.west);
-\draw[arrow] (g2.south) -- node[lbl, left=3pt]{yes} (g3.north);
+\draw[arrow] (g2.south) -- node[lbl, left=4pt]{yes} (g3.north);
 
-% Orthogonal --| elbows from Gate 3 south/west/east
-\coordinate (g3split) at ($(g3.south) + (0,-4.5mm)$);
+% Orthogonal --| elbows from Gate 3 south with generous stem height
+\coordinate (g3split) at ($(g3.south) + (0,-7.5mm)$);
 \draw[line width=0.9pt, draw=oiSlate] (g3.south) -- (g3split);
-\draw[arrow] (g3split) -| node[lbl, pos=0.25, above=1.5pt]{no} (f1.north);
-\draw[arrow] (g3split) -| node[lbl, pos=0.25, above=1.5pt]{yes} (p1.north);
+\draw[arrow] (g3split) -| node[lbl, pos=0.25, above=2pt]{no} (f1.north);
+\draw[arrow] (g3split) -| node[lbl, pos=0.25, above=2pt]{yes} (p1.north);
 
 \end{tikzpicture}
 \end{document}
