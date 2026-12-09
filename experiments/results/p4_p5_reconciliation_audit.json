@@ -1,0 +1,72 @@
+{
+  "cost_sensitivity_sample": [
+    {
+      "abstention_burden_reduction_pct": 75.51,
+      "contract_reeval_risk": 1.2,
+      "cost_false_assurance_c_FA": 2.0,
+      "cost_indeterminate_c_I": 0.1,
+      "permissive_doc_only_risk": 98.0,
+      "stored_conservative_risk": 4.9
+    },
+    {
+      "abstention_burden_reduction_pct": 75.51,
+      "contract_reeval_risk": 3.0,
+      "cost_false_assurance_c_FA": 2.0,
+      "cost_indeterminate_c_I": 0.25,
+      "permissive_doc_only_risk": 98.0,
+      "stored_conservative_risk": 12.25
+    },
+    {
+      "abstention_burden_reduction_pct": 75.51,
+      "contract_reeval_risk": 6.0,
+      "cost_false_assurance_c_FA": 2.0,
+      "cost_indeterminate_c_I": 0.5,
+      "permissive_doc_only_risk": 98.0,
+      "stored_conservative_risk": 24.5
+    },
+    {
+      "abstention_burden_reduction_pct": 75.51,
+      "contract_reeval_risk": 1.2,
+      "cost_false_assurance_c_FA": 10.0,
+      "cost_indeterminate_c_I": 0.1,
+      "permissive_doc_only_risk": 490.0,
+      "stored_conservative_risk": 4.9
+    },
+    {
+      "abstention_burden_reduction_pct": 75.51,
+      "contract_reeval_risk": 3.0,
+      "cost_false_assurance_c_FA": 10.0,
+      "cost_indeterminate_c_I": 0.25,
+      "permissive_doc_only_risk": 490.0,
+      "stored_conservative_risk": 12.25
+    },
+    {
+      "abstention_burden_reduction_pct": 75.51,
+      "contract_reeval_risk": 6.0,
+      "cost_false_assurance_c_FA": 10.0,
+      "cost_indeterminate_c_I": 0.5,
+      "permissive_doc_only_risk": 490.0,
+      "stored_conservative_risk": 24.5
+    }
+  ],
+  "reconciliation": {
+    "p4_binary_exact_acc_both": 0.5,
+    "p4_docker_rows": 360,
+    "p4_skipped_arm_action_aware_positives": 0,
+    "p4_skipped_arm_doc_only_positives": 180,
+    "p5_reconciled_unknown_to_negative": 37,
+    "p5_reevaluated_distribution": {
+      "Indeterminate": 12,
+      "Negative": 37,
+      "Positive": 31
+    },
+    "p5_reevaluated_exact_acc": 0.85,
+    "p5_stored_distribution": {
+      "Indeterminate": 49,
+      "Negative": 0,
+      "Positive": 31
+    },
+    "p5_stored_exact_acc": 0.3875,
+    "p5_total_records": 80
+  }
+}

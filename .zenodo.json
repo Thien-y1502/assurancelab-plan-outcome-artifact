@@ -1,6 +1,6 @@
 {
   "title": "Evidence-Bound Plan-to-Outcome Verification and Archetype-Held-Out Evaluation for Cloud Service Recovery: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
-  "description": "Reproducibility figures, CSV datasets, and provenance metadata for Evidence-Bound Plan-to-Outcome Verification in Cloud Service Recovery.",
+  "description": "Reproducibility verification scripts, P4/P5 reconciliation data, figures, and provenance metadata for Cloud Recovery",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
