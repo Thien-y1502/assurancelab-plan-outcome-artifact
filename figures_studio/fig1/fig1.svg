@@ -885,7 +885,6 @@
 </g>
 <path fill="none" stroke-width="0.89664" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(19.999695%, 25.489807%, 33.332825%)" stroke-opacity="1" stroke-miterlimit="10" d="M 182.119823 -82.498897 L 282.63133 -81.993105 " transform="matrix(0.996271, 0, 0, -0.996271, 58.680362, 46.718882)"/>
 <path fill-rule="nonzero" fill="rgb(19.999695%, 25.489807%, 33.332825%)" fill-opacity="1" stroke-width="0.89664" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(19.999695%, 25.489807%, 33.332825%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.385813 0.00153405 L 1.565333 1.287295 L 2.837105 -0.00130409 L 1.564131 -1.284919 Z M 5.385813 0.00153405 " transform="matrix(0.996221, -0.00502121, -0.00502121, -0.996221, 337.654077, 128.419197)"/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 261.957031 126.214844 L 322.59375 126.214844 L 322.59375 115.25 L 261.957031 115.25 Z M 261.957031 126.214844 "/>
 <g fill="rgb(19.999695%, 25.498962%, 33.299255%)" fill-opacity="1">
 <use xlink:href="#glyph-8-0" x="263.444277" y="122.793602"/>
 <use xlink:href="#glyph-8-1" x="267.410504" y="122.793602"/>
@@ -907,7 +906,6 @@
 </g>
 <path fill="none" stroke-width="0.89664" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(83.529663%, 36.863708%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M 348.945008 -61.679077 L 348.945008 -26.18736 " transform="matrix(0.996271, 0, 0, -0.996271, 58.680362, 46.718882)"/>
 <path fill-rule="nonzero" fill="rgb(83.529663%, 36.863708%, 0%)" fill-opacity="1" stroke-width="0.89664" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(83.529663%, 36.863708%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.387067 -0.000918 L 1.564218 1.285127 L 2.838501 -0.000918 L 1.564218 -1.286963 Z M 5.387067 -0.000918 " transform="matrix(0, -0.996271, -0.996271, 0, 406.323304, 75.409948)"/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 409.746094 93.886719 L 460.160156 93.886719 L 460.160156 82.917969 L 409.746094 82.917969 Z M 409.746094 93.886719 "/>
 <g fill="rgb(19.999695%, 25.498962%, 33.299255%)" fill-opacity="1">
 <use xlink:href="#glyph-8-6" x="411.236485" y="90.462171"/>
 </g>

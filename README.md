@@ -2,7 +2,7 @@
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Reproducibility verification scripts, P4/P5 reconciliation data, figures, and provenance metadata for Cloud Recovery
+Reproducible IEEE manuscript artifact and Stage 5B verified figures for assurancelab-plan-outcome-artifact.
 
 ## Repository Structure
 

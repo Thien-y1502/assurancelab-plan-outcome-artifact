@@ -6,11 +6,11 @@ import numpy as np
 
 OUT = Path(__file__).resolve().parent
 PAPER_DIR = OUT.parent.parent
-for cand in [OUT.parent, PAPER_DIR.parent / "_SHARED_Q1_STUDIO_V2"]:
+for cand in [PAPER_DIR.parent / "_SHARED_Q1_STUDIO_V2", OUT.parent]:
     if (cand / "q1_figure_kit.py").exists():
         sys.path.insert(0, str(cand))
         break
-from q1_figure_kit import OI, apply_style, style_axes, ortho_callout, export_figure
+from q1_figure_kit import OI, apply_style, style_axes, ortho_callout, place_top_legend, export_figure
 
 apply_style(preset="ieee_journal", base_font=9.5, title_font=10.5, tick_font=9.0, legend_font=9.0)
 
@@ -19,7 +19,7 @@ rows = list(csv.DictReader(csv_path.open(encoding="utf-8")))
 pa = [r for r in rows if r["panel"] == "a"]
 pb = [r for r in rows if r["panel"] == "b"]
 
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.16, 3.15), gridspec_kw={"width_ratios": [1.0, 1.38]})
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.16, 3.30), gridspec_kw={"width_ratios": [1.0, 1.38]}, constrained_layout=True)
 
 # Panel (a): Paired decision coverage (n=360)
 cats_a = [r["category"] for r in pa]
@@ -37,9 +37,8 @@ ax1.text(1, 270, "180\n(50%)", ha="center", va="center", color=OI["black"], font
 ax1.set_xticks(x_a)
 ax1.set_xticklabels(cats_a, fontsize=9.0)
 ax1.set_ylabel("Count of paired records (n = 360)", fontsize=9.5)
-ax1.set_ylim(0, 445)
+ax1.set_ylim(0, 405)
 ax1.set_yticks([0, 100, 200, 300, 360])
-ax1.legend(loc="upper center", ncol=2, fontsize=9.0)
 ax1.set_title("(a) Paired Decision Distribution", fontsize=10.0, pad=6)
 style_axes(ax1, grid="major")
 ax1.xaxis.grid(False)
@@ -67,12 +66,11 @@ ax2.set_xticklabels(cats_b, fontsize=9.0)
 ax2.set_ylabel("Configured RTO field (min)", fontsize=9.5)
 ax2.set_ylim(18, 70)
 ax2.set_yticks([20, 25, 35, 45, 55, 60])
-ax2.legend(loc="upper right", fontsize=9.0)
 ax2.set_title("(b) Executed-Arm Scenario RTO Field", fontsize=10.0, pad=6)
 style_axes(ax2, grid="major")
 ax2.xaxis.grid(False)
 
-fig.tight_layout(w_pad=1.8)
+place_top_legend(fig, ncol=4, y=1.01, fontsize=8.5)
 export_figure(
     fig,
     OUT,

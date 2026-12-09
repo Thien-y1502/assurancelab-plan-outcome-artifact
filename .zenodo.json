@@ -1,16 +1,13 @@
 {
   "title": "Evidence-Bound Plan-to-Outcome Verification and Archetype-Held-Out Evaluation for Cloud Service Recovery: Reproducibility Code, Benchmark Data, and Vector Figures (v1.0.0)",
-  "description": "Reproducibility verification scripts, P4/P5 reconciliation data, figures, and provenance metadata for Cloud Recovery",
+  "description": "Reproducible IEEE manuscript artifact and Stage 5B verified figures for assurancelab-plan-outcome-artifact.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
   "version": "1.0.0",
   "keywords": [
-    "cloud-recovery",
-    "business-continuity",
-    "fail-closed-assurance",
-    "domain-holdout",
-    "semantic-contracts"
+    "reproducibility",
+    "scientific-computing"
   ],
   "creators": [
     {
